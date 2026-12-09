@@ -21,4 +21,5 @@ I'm interested in the intersection of **Medicine, Artificial Intelligence and Da
 Learning, experimenting, asking better questions and building step by step.
 
 ### 🤝 Let's Connect
-[LinkedIn](https://www.linkedin.com/in/caleb-felodi-202528252/)
+- [LinkedIn](https://www.linkedin.com/in/caleb-felodi-202528252/)
+- [GitHub](https://github.com/calsamfelodi-web)

@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Caleb FELODI 👋☺️
 
-<!--
-**calsamfelodi-web/calsamfelodi-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Medical student at the University of Abomey-Calavi, Benin.
 
-Here are some ideas to get you started:
+I'm interested in the intersection of **Medicine, Artificial Intelligence and Data Science**, particularly in exploring how technology can contribute to better healthcare.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Areas of Interest
+- Artificial Intelligence in Healthcare
+- Data Science & Machine Learning
+- Digital Health
+- Neuroscience and Surgical Innovation
+- Research and Technology
+
+### 🛠️ Currently Exploring
+- Python
+- NumPy & Pandas
+- Machine Learning fundamentals
+- AI applications in healthcare
+
+### 🌱 My Approach
+Learning, experimenting, asking better questions and building step by step.
+
+### 🤝 Let's Connect
+[LinkedIn](https://www.linkedin.com/in/caleb-felodi-202528252/)
